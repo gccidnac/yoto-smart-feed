@@ -7,7 +7,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:30:37 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:28:19 +0000</lastBuildDate>
+    <item>
+      <title>Mysteries of Science - What happened to Amelia Earhart?</title>
+      <description>&lt;p&gt;We’re back in the archives, because a new lead has turned up in one of the coldest cases this show has ever opened.&lt;/p&gt; &lt;p&gt;In July 1937, record-breaking pilot Amelia Earhart and her navigator Fred Noonan took off from Papua New Guinea for tiny Howland Island, in the middle of the Pacific, and were never seen again. Dan and Ciaran follow her story from a homemade ramp on her parents’ tool shed to becoming the first woman to fly solo across the Atlantic. Little People, Big Dreams author Isabel Sánchez Vegara and explorer Kari Herbert explain why she became a hero, and Science Museum curator Heather Bennett reveals how pilots found their way across oceans in the 1930s, and why a missing radio operator mattered so much.&lt;/p&gt; &lt;p&gt;Then it’s on to the theories, from a mysterious skull found on Gardner Island to the wild idea that Amelia lived out her days under a new name in New Jersey. Will we ever know the truth?&lt;/p&gt;&lt;p&gt;See &lt;a href="https://omnystudio.com/listener"&gt;omnystudio.com/listener&lt;/a&gt; for privacy information.&lt;/p&gt;</description>
+      <guid isPermaLink="false">ce4d859d-0ef9-4d4d-905e-b4f700c13b16</guid>
+      <enclosure url="https://pscrb.fm/rss/p/traffic.omny.fm/d/clips/289ceca7-bef3-48af-9f74-a4ba0095cab1/e0fbfba9-7a9d-4ef8-ae28-aa9200be73bf/ce4d859d-0ef9-4d4d-905e-b4f700c13b16/audio.mp3?utm_source=Podcast&amp;in_playlist=028c0140-45a3-4bd6-b6a0-acf300c85232" length="26464048" type="audio/mpeg"/>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>1652</itunes:duration>
+    </item>
     <item>
       <title>Million Bazillion - Shopping Guide 2: Why does it feel so good to spend money?</title>
       <description>&lt;p&gt;Welcome to week two of &lt;strong&gt;Million Bazillion’s Shopping Guide&lt;/strong&gt; series. This holiday season, we’re sharing a collection of episodes from our archive that help us make better choices when we’re shopping. And we’re offering a special printable &lt;a class="default" href="http://marketplace.org/shopping"&gt;Million Bazillion Shopping Guide&lt;/a&gt; – it’s full of activities, coloring pages, and conversation starters to let listeners practice what they learned.&lt;/p&gt;&lt;br /&gt;&lt;p&gt;In today’s episode, Bridget takes Ryan on a shopping spree to cheer him up after he loses a podcasting competition. But the trip gets out of hand when all sorts of feelings start bubbling up – why can’t Ryan stop spending? The duo gets help from experts who share ways to keep our brains in line, and make spending choices that fit with what we believe.&lt;/p&gt;</description>
@@ -159,14 +167,6 @@
       <enclosure url="https://pscrb.fm/rss/p/traffic.omny.fm/d/clips/289ceca7-bef3-48af-9f74-a4ba0095cab1/e0fbfba9-7a9d-4ef8-ae28-aa9200be73bf/3dfd110d-f5e2-4155-af7b-b4a600a1e1d6/audio.mp3?utm_source=Podcast&amp;in_playlist=028c0140-45a3-4bd6-b6a0-acf300c85232" length="22836992" type="audio/mpeg"/>
       <pubDate>Fri, 14 Aug 2026 09:54:22 +0000</pubDate>
       <itunes:duration>1425</itunes:duration>
-    </item>
-    <item>
-      <title>Bobby Wonder: Superhero Adventure Stories for Kids - S18E05 - Bobby Wonder: Story Time with Grabstack</title>
-      <description>During one of Pflugerville’s Open Mic Nights, Grabstack takes to the stage to tell his life story… a story with as many twists and turns as a Lucy Wow invented-roller coaster!</description>
-      <guid isPermaLink="false">ff5f01bc-8a65-11f1-8f2d-97227b59bd60</guid>
-      <enclosure url="https://traffic.megaphone.fm/STM3632347019.mp3" length="10000000" type="audio/mpeg"/>
-      <pubDate>Tue, 11 Aug 2026 10:00:00 +0000</pubDate>
-      <itunes:duration>1174</itunes:duration>
     </item>
   </channel>
 </rss>
