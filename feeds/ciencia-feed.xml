@@ -7,7 +7,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 18:43:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:49:19 +0000</lastBuildDate>
+    <item>
+      <title>Cráneo: Ciencia para niños curiosos - Serpientes Constrictoras: ¿Cómo cazan sin veneno?</title>
+      <description>Algunas serpientes tienen una estrategia de caza sorprendente: ¡utilizan la fuerza de sus propios músculos para atrapar a sus presas! 🐍 En este episodio, junto a Álvaro Camina, conservador de reptiles y anfibios de Faunia, descubrimos cómo cazan las serpientes constrictoras, cómo pueden tragar animales enormes y cómo los científicos las estudian en plena naturaleza. 🔎🌿 💬 Para conversar en familia:  Si tuvieran que explicarles a otras personas por qué no debemos tenerle miedo a todas las ...</description>
+      <guid isPermaLink="false">Buzzsprout-20236858</guid>
+      <enclosure url="https://www.buzzsprout.com/2635355/episodes/20236858-serpientes-constrictoras-como-cazan-sin-veneno.mp3" length="16609030" type="audio/mpeg"/>
+      <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
+      <itunes:duration>1377</itunes:duration>
+    </item>
     <item>
       <title>Cráneo: Ciencia para niños curiosos - Felinos Salvajes de Latinoamérica: gatos que casi nadie conoce</title>
       <description>En Latinoamérica viven unas 12 especies de felinos salvajes. Está el jaguar, que muerde más fuerte que un león, y también la güiña, que es más chiquita que un gato de casa 🐆 En este episodio, Mariam Weston, coordinadora del Grupo de Trabajo para el Ocelote en México, nos presenta al margay, al yaguarundí, al gato andino y a otros felinos que casi nadie conoce. 💛 Apoya a Cumbre Kids en 2027: Únete al Club de los Curiosos 📊 Informe de impacto 2026 de Cumbre Kids (logros, episodios más escuchado...</description>
@@ -159,14 +167,6 @@
       <enclosure url="https://www.buzzsprout.com/2635355/episodes/19733414-inundaciones-por-huracanes-como-un-huracan-mueve-tanta-agua.mp3" length="14906504" type="audio/mpeg"/>
       <pubDate>Tue, 01 Sep 2026 08:00:00 +0000</pubDate>
       <itunes:duration>1234</itunes:duration>
-    </item>
-    <item>
-      <title>Cráneo: Ciencia para niños curiosos - La Madre de la Culebra: ¿serpiente o escarabajo?</title>
-      <description>¿Sabías que en los bosques de Chile vive una criatura tan temida que le pusieron el nombre de LA MADRE DE LA CULEBRA!? Se dice que es gigante, que se mueve como serpiente... ¡y que trae mala suerte! Pero Cráneos, ni siquiera es una serpiente. Para separar eso de la mala suerte de la realidad, en este episodio nos acompaña Gabriela Pérez Garcés, dueña de un museo de insectos en Santiago de Chile.  Conversa con los Cráneo: Si tuvieras que pasar 7 años escondido dentro de un tronco como la ...</description>
-      <guid isPermaLink="false">Buzzsprout-19706285</guid>
-      <enclosure url="https://www.buzzsprout.com/2635355/episodes/19706285-la-madre-de-la-culebra-serpiente-o-escarabajo.mp3" length="16749254" type="audio/mpeg"/>
-      <pubDate>Thu, 27 Aug 2026 09:00:00 +0000</pubDate>
-      <itunes:duration>1389</itunes:duration>
     </item>
   </channel>
 </rss>
