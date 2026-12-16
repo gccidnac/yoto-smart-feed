@@ -7,7 +7,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:59:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:48:57 +0000</lastBuildDate>
+    <item>
+      <title>Sparkle Stories Podcast - "Candleberry Elf" from the So Many Fairies collection</title>
+      <guid isPermaLink="false">bc85f6eb-75f6-43a3-88de-504f74e1b122</guid>
+      <enclosure url="https://traffic.libsyn.com/secure/sparklestories/2026_December_-_Week_3_-_So_Many_Fairies_-_Candleberry_Elf.mp3?dest-id=153942" length="52311387" type="audio/mpeg"/>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
+      <itunes:duration>21:43</itunes:duration>
+    </item>
     <item>
       <title>What If World - Stories for Kids - 418. Colt asks: What if Randall Radbot got less rad?</title>
       <description>Subscribe at whatifworld.fun, Support the show with Holiday Deals!!! Plus, all our Yoto Cards are finally back in stock!
@@ -289,20 +296,6 @@ Eric and Karen O'Keeffe make What If World. Our producer is Miss Lynn. Character
       <enclosure url="https://sphinx.acast.com/p/open/s/62cebd180ce17d0012d3347b/e/6af73c54cc76a302c4c4fefd/media.mp3" length="7035924" type="audio/mpeg"/>
       <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
       <itunes:duration>14:39</itunes:duration>
-    </item>
-    <item>
-      <title>Story Pirates - How To Escape From Prison</title>
-      <description>Once again, the Story Pirates are teaching the children of the world everything they need to know, like how to escape from prison. Hold on…who approved this?! Written by a 10 year old from Missouri named Eden.&amp;nbsp;
-
-Submit kids’ stories at storypirates.com/submit-a-story
-
-Check out Story Quest, our in-school digital creative writing program, at storypirates.com/about-story-quest
-
-Learn about Story Love, our corporate volunteer program, at storypirateschangemakers.org/story-love</description>
-      <guid isPermaLink="false">35d5c824-d3cd-11f1-a57b-fbefefc8fed3</guid>
-      <enclosure url="https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/claritaspod.com/measure/pscrb.fm/rss/p/mgln.ai/e/491/traffic.megaphone.fm/LEME4691150275.mp3" length="10000000" type="audio/mpeg"/>
-      <pubDate>Thu, 12 Nov 2026 09:00:00 +0000</pubDate>
-      <itunes:duration>1326</itunes:duration>
     </item>
   </channel>
 </rss>
