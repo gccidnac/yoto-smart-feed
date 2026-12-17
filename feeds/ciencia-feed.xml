@@ -7,7 +7,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:48:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:33:53 +0000</lastBuildDate>
+    <item>
+      <title>Cráneo: Ciencia para niños curiosos - Exoplanetas: ¿¡Planetas donde llueve hierro y diamantes!?</title>
+      <description>Hay planetas con dos, tres y hasta cuatro soles. Hay planetas que flotan solos por la galaxia, sin ninguna estrella. Y resulta que el sistema solar raro… es el nuestro 🪐 En este episodio, Bryant González, astrónomo que trabaja en un planetario en Paraguay, responde las preguntas de los niños sobre los exoplanetas: qué son, cuál es el más grande, por qué Plutón dejó de ser planeta y si puede haber vida allá afuera. ¡Envía las preguntas de tus peques! https://cumbremedia.com/preguntas Más ...</description>
+      <guid isPermaLink="false">Buzzsprout-20285750</guid>
+      <enclosure url="https://www.buzzsprout.com/2635355/episodes/20285750-exoplanetas-planetas-donde-llueve-hierro-y-diamantes.mp3" length="22637349" type="audio/mpeg"/>
+      <pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
+      <itunes:duration>1881</itunes:duration>
+    </item>
     <item>
       <title>Cráneo: Ciencia para niños curiosos - Sarisariñama: Un abismo con un mundo casi desconocido</title>
       <description>¿Se imaginan un lugar tan aislado que, dentro de unos enormes agujeros en la tierra, viven plantas y animales que no se encuentran en ningún otro rincón del planeta? 🌿🐸 En este episodio, junto a Karen Brewer-Carías, exploradora, nos adentramos en Sarisariñama para descubrir sus misteriosos abismos, conocer las especies que habitan en ellos y entender cómo se formaron estas enormes cavidades. También descubriremos cómo es explorar un lugar tan difícil de alcanzar y qué buscan los científicos c...</description>
@@ -159,14 +167,6 @@
       <enclosure url="https://www.buzzsprout.com/2635355/episodes/19821248-nutrias-marinas-la-criatura-que-duerme-tomada-de-la-mano.mp3" length="22553139" type="audio/mpeg"/>
       <pubDate>Thu, 17 Sep 2026 11:00:00 +0000</pubDate>
       <itunes:duration>1872</itunes:duration>
-    </item>
-    <item>
-      <title>Cráneo: Ciencia para niños curiosos - (Reposición) Cuastecomate: El árbol que hace música</title>
-      <description>¡Un árbol que hace música! En este episodio de Camaleón, viajamos a México para conversar con Cristóbal Sánchez del Jardín Botánico de Vallarta, quien nos cuenta todo sobre el cuastecomate, un árbol sorprendente cuyos frutos se han usado por siglos para hacer instrumentos musicales, medicinas y mucho más. Descubriremos su historia, escucharemos las preguntas curiosas de nuestros Camaleones y terminaremos con una actividad especial para hacer en casa. ¡Prepárense para el sonido del cuaste...</description>
-      <guid isPermaLink="false">Buzzsprout-19781711</guid>
-      <enclosure url="https://www.buzzsprout.com/2635355/episodes/19781711-reposicion-cuastecomate-el-arbol-que-hace-musica.mp3" length="20243950" type="audio/mpeg"/>
-      <pubDate>Thu, 10 Sep 2026 09:00:00 +0000</pubDate>
-      <itunes:duration>1679</itunes:duration>
     </item>
   </channel>
 </rss>
