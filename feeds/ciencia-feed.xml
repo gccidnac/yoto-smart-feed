@@ -7,7 +7,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:37:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:45:32 +0000</lastBuildDate>
+    <item>
+      <title>Sapiensantes - Sapiensantes - T5 - E1. Piel de gallina</title>
+      <description>&lt;p&gt;&amp;iquest;Sabes de d&amp;oacute;nde viene la expresi&amp;oacute;n &amp;quot;tengo la piel de gallina&amp;quot;? &amp;iquest;Y a qu&amp;eacute; se debe? &amp;iquest;Por qu&amp;eacute; se nos eriza la piel o se nos pone el pelo de punta? En el estreno de la 5&amp;ordm; temporada de&amp;nbsp;&lt;em&gt;Sapiensantes&lt;/em&gt;, &lt;strong&gt;Xaviera Torres&lt;/strong&gt; responde a muchos ni&amp;ntilde;os que le consultan sobre estas cuestiones. Spoiler: Hay una tal Pili que tiene algo que ver. &lt;/p&gt;&lt;div&gt;&lt;br /&gt;&lt;a href="https://www.rtve.es/play/audios/sapiensantes/sapiensantes-t5-e1-piel-gallina/17365640/"&gt;Escuchar audio&lt;/a&gt;&lt;/div&gt;&lt;img alt="" src="http://secure-uk.imrworldwide.com/cgi-bin/m?ci=es-rssrtve&amp;amp;cg=F-N-B-TERNE-TERPROGR-TERMAGAZ-TESHORAA&amp;amp;si=https://www.rtve.es/play/audios/sapiensantes/sapiensantes-t5-e1-piel-gallina/17365640/" /&gt;</description>
+      <guid isPermaLink="false">https://www.rtve.es/a/17365640/</guid>
+      <enclosure url="https://ztnr.rtve.es/ztnr/17365640.mp3" length="58662764" type="audio/mpeg"/>
+      <pubDate>Sun, 20 Dec 2026 05:30:11 +0000</pubDate>
+      <itunes:duration>00:24:26</itunes:duration>
+    </item>
     <item>
       <title>Cráneo: Ciencia para niños curiosos - Exoplanetas: ¿¡Planetas donde llueve hierro y diamantes!?</title>
       <description>Hay planetas con dos, tres y hasta cuatro soles. Hay planetas que flotan solos por la galaxia, sin ninguna estrella. Y resulta que el sistema solar raro… es el nuestro 🪐 En este episodio, Bryant González, astrónomo que trabaja en un planetario en Paraguay, responde las preguntas de los niños sobre los exoplanetas: qué son, cuál es el más grande, por qué Plutón dejó de ser planeta y si puede haber vida allá afuera. ✨ Enviar preguntas: www.cumbremedia.com/preguntas Más de Cráneo y Cumbre Kids ⚛...</description>
@@ -159,14 +167,6 @@
       <enclosure url="https://www.buzzsprout.com/2635355/episodes/19855761-que-pasa-cuando-caen-las-hojas-la-sorpresa-del-otono.mp3" length="19434188" type="audio/mpeg"/>
       <pubDate>Thu, 24 Sep 2026 09:00:00 +0000</pubDate>
       <itunes:duration>1612</itunes:duration>
-    </item>
-    <item>
-      <title>Cráneo: Ciencia para niños curiosos - Nutrias Marinas: la criatura que duerme tomada de la mano</title>
-      <description>¿Sabías que hay un animal que duerme flotando en el mar, tomado de la mano con sus amigos para no irse a la deriva!? Todo empezó con una carta misteriosa que encontramos dentro de una botella en la playa... Para ayudarnos a descifrarla, en este episodio nos acompaña Luis Cruz, de Hispanic Access Foundation y voluntario en un acuario cerca de Monterey, California, donde trabaja directamente con nutrias marinas. ¡Y tenemos a nuestra amiga cohost para ayudarnos a conocer a esta criatura del mar!...</description>
-      <guid isPermaLink="false">Buzzsprout-19821248</guid>
-      <enclosure url="https://www.buzzsprout.com/2635355/episodes/19821248-nutrias-marinas-la-criatura-que-duerme-tomada-de-la-mano.mp3" length="22748697" type="audio/mpeg"/>
-      <pubDate>Thu, 17 Sep 2026 11:00:00 +0000</pubDate>
-      <itunes:duration>1888</itunes:duration>
     </item>
   </channel>
 </rss>
