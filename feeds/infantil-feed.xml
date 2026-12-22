@@ -7,7 +7,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:30:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:39:19 +0000</lastBuildDate>
+    <item>
+      <title>Bobby Wonder: Superhero Adventure Stories for Kids - Bobby Wonder Special: A Mighty Mila Christmas Carol</title>
+      <description>It’s merry Christmas Time in Pflugerville, but there’s one grumpy kid in town who is making everyone else miserable: Mighty Mila. Can this resident humbug be turned around to the jolly Christmas Spirit?!</description>
+      <guid isPermaLink="false">6d18275a-fd85-11f1-b662-5338c78cda49</guid>
+      <enclosure url="https://traffic.megaphone.fm/STM4318955919.mp3" length="10000000" type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
+      <itunes:duration>1342</itunes:duration>
+    </item>
     <item>
       <title>Million Bazillion - A thank you from Kai</title>
       <description>&lt;p&gt;What you invest in Marketplace comes back to you as trustworthy, independent journalism for all. Thank you for being part of the community that makes this work possible, and for supporting our nonprofit newsroom.&lt;/p&gt;&lt;br /&gt;&lt;p&gt;Marketplace is more than a podcast. Check out our original reporting and financial literacy content at &lt;a href="https://www.marketplace.org/"&gt;marketplace.org&lt;/a&gt; — and consider &lt;a class="default" href="https://mktplc.org/support-pmshow"&gt;making an investment&lt;/a&gt; in our future.&lt;/p&gt;</description>
@@ -159,14 +167,6 @@
       <enclosure url="https://pscrb.fm/rss/p/traffic.omny.fm/d/clips/289ceca7-bef3-48af-9f74-a4ba0095cab1/e0fbfba9-7a9d-4ef8-ae28-aa9200be73bf/ad21e49f-0db5-442b-be7b-b4bf010794a5/audio.mp3?utm_source=Podcast&amp;in_playlist=028c0140-45a3-4bd6-b6a0-acf300c85232" length="22894262" type="audio/mpeg"/>
       <pubDate>Thu, 10 Sep 2026 23:00:00 +0000</pubDate>
       <itunes:duration>1429</itunes:duration>
-    </item>
-    <item>
-      <title>Bobby Wonder: Superhero Adventure Stories for Kids - S18E07 - Bobby Wonder: Opposite Day</title>
-      <description>Today is opposite day! But Bobby and the gang didn’t expect that to mean literally. Why is everything happening in the opposite direction than it’s supposed to!?</description>
-      <guid isPermaLink="false">bb1de1ac-8a66-11f1-90fe-ef5ed53593bf</guid>
-      <enclosure url="https://traffic.megaphone.fm/STM5972560865.mp3" length="10000000" type="audio/mpeg"/>
-      <pubDate>Tue, 08 Sep 2026 10:00:00 +0000</pubDate>
-      <itunes:duration>1065</itunes:duration>
     </item>
   </channel>
 </rss>
