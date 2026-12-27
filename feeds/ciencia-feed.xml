@@ -7,7 +7,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:36:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:48:36 +0000</lastBuildDate>
+    <item>
+      <title>Sapiensantes - Sapiensantes - T5 – E2.  Eco y sonido</title>
+      <description>&lt;p&gt;&amp;iquest;Por qu&amp;eacute; las cuevas tienen &lt;strong&gt;eco&lt;/strong&gt;? &amp;iquest;A qu&amp;eacute; se debe? Para responder a estas preguntas, &lt;strong&gt;Xaviera Torres&lt;/strong&gt; ha de explicar primero c&amp;oacute;mo se producen las &lt;strong&gt;ondas sonoras&lt;/strong&gt;. En este cap&amp;iacute;tulo, Xaviera aclara tambi&amp;eacute;n c&amp;oacute;mo estas viajan hasta el o&amp;iacute;do y de qu&amp;eacute; manera funciona el sistema auditivo de los seres humanos. Y, de regalo, aprenderemos c&amp;oacute;mo &lt;strong&gt;se orientan los murci&amp;eacute;lagos en la oscuridad&lt;/strong&gt;.&lt;/p&gt;&lt;div&gt;&lt;br /&gt;&lt;a href="https://www.rtve.es/play/audios/sapiensantes/sapiensantes-t5-e2-eco-sonido/17371330/"&gt;Escuchar audio&lt;/a&gt;&lt;/div&gt;&lt;img alt="" src="http://secure-uk.imrworldwide.com/cgi-bin/m?ci=es-rssrtve&amp;amp;cg=F-N-B-TERNE-TERPROGR-TERMAGAZ-TESHORAA&amp;amp;si=https://www.rtve.es/play/audios/sapiensantes/sapiensantes-t5-e2-eco-sonido/17371330/" /&gt;</description>
+      <guid isPermaLink="false">https://www.rtve.es/a/17371330/</guid>
+      <enclosure url="https://ztnr.rtve.es/ztnr/17371330.mp3" length="65412524" type="audio/mpeg"/>
+      <pubDate>Sun, 27 Dec 2026 07:00:26 +0000</pubDate>
+      <itunes:duration>00:27:15</itunes:duration>
+    </item>
     <item>
       <title>Cráneo: Ciencia para niños curiosos - ¡Feliz Navidad, Cráneos!</title>
       <description>Este año aprendimos que el color lo pinta el cerebro, que las hojas saben cuándo descansar y que en un planeta lejano llueve metal. Y ninguna de esas preguntas la inventamos nosotros: las hicieron ustedes 🎄 Gracias a los niños y niñas que nos prestaron su voz, a las familias que nos escuchan en el carro, en la cocina o antes de dormir, y a cada científico que respondió con paciencia.  Más de Cráneo y Cumbre Kids ⚛️ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠El Club de los Curiosos⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠&amp;nbs...</description>
@@ -159,14 +167,6 @@
       <enclosure url="https://www.buzzsprout.com/2635355/episodes/19891471-electricidad-la-energia-que-mueve-el-mundo-y-tu-propio-cuerpo.mp3" length="22013449" type="audio/mpeg"/>
       <pubDate>Thu, 01 Oct 2026 10:00:00 +0000</pubDate>
       <itunes:duration>1828</itunes:duration>
-    </item>
-    <item>
-      <title>Cráneo: Ciencia para niños curiosos - Ciencia con Panas: la nueva serie de Cráneo</title>
-      <description>Hace millones de años, en un desierto de Falcón, había cocodrilos gigantes y otras criaturas asombrosas. Y esa es apenas una de las historias de Ciencia con Panas, la nueva serie de Cráneo. Ciencia de Venezuela, contada por gente de Venezuela que sabe de verdad. Minas, microchips, bosques secos y hasta una naranja que necesita tecnología. Las preguntas, como siempre, las ponen los niños. Además, con esta serie la comunidad de Cráneo puede apoyar a organizaciones que ayudan a familias afectada...</description>
-      <guid isPermaLink="false">Buzzsprout-19891495</guid>
-      <enclosure url="https://www.buzzsprout.com/2635355/episodes/19891495-ciencia-con-panas-la-nueva-serie-de-craneo.mp3" length="1029927" type="audio/mpeg"/>
-      <pubDate>Thu, 01 Oct 2026 09:00:00 +0000</pubDate>
-      <itunes:duration>80</itunes:duration>
     </item>
   </channel>
 </rss>
